@@ -1,7 +1,10 @@
 <p align="center">
-  <img src="assets/mia-banner.png"  width="100%">
+  <img src="mia-banner.png"  width="100%">
 </p>
-**A modifiable AI assistant that lives in your terminal** Ask questions, search and edit local files, run shell or SSH tasks, download files, and inspect images using a model provider you configure. This project is a (very) early work in progress! Support will not be provided, use at your own risk!
+
+## **A user-friendly AI assistant for your terminal**
+
+Ask questions, search and edit local files, run shell or SSH tasks, download files, and inspect images using a model provider you configure. This project is a (very) early work in progress! Support will not be provided, use at your own risk!
 
 Mia is a small Python CLI for Linux Mint, Ubuntu, and Debian. It uses the Python standard library and an OpenAI-compatible `/chat/completions` API; no Python packages are required. It is an experimental personal project, not a security boundary or a substitute for reviewing commands before execution.
 
